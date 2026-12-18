@@ -147,14 +147,14 @@ The indexed lookup reduced measured execution time by 99.88% and execution share
 
 ## 10. Reproduction instructions
 
-Connect to a PostgreSQL practice database using `psql`. From the project directory, run these files in order:
+Connect to a fresh, dedicated PostgreSQL benchmark database using `psql`. From the project directory, run these files in order:
 
 ```text
-\i 01_create_table.sql
-\i 02_generate_data.sql
-\i 03_before_index.sql
-\i 04_create_index.sql
-\i 05_after_index.sql
+\i sql/01_create_table.sql
+\i sql/02_generate_data.sql
+\i sql/03_before_index.sql
+\i sql/04_create_index.sql
+\i sql/05_after_index.sql
 ```
 
 Use a fresh benchmark table with no existing index. Run the data generation script only once per fresh table to avoid duplicate records. Do not delete existing tables or indexes belonging to other projects.
